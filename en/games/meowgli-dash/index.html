@@ -1,0 +1,262 @@
+<!doctype html><html lang="en" data-state="cover" style="--btn:linear-gradient(#ff7a50,#ee5636);--btn-flat:#f2603c;--btn-ink:#fffaf0;--btn-r:28px;--btn-sh:0 7px 0 #b63a22,0 0 0 4px #fff6e2,0 11px 0 4px #cda877,0 20px 34px rgba(50,20,40,.38);--btn-ts:0 3px 0 rgba(150,40,20,.55);--key:#fff6e2;--key-ink:#3a2344;--key-r:15px;--key-sh:0 3px 0 #e2c08a,0 6px 14px rgba(40,20,50,.22);--deep:#4b2a2c;--deep-ink:#fff3df;--ground:#cfb770;--teach:#fff6e2;--teach-top:56%"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="connect-src 'self' data: blob: https://meowgli.app https://meowgli-count.pages.dev"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Play Meowgli Dash — Free Kitten Runner, No Ads</title><meta name="description" content="A kitten, lost lambs and a butcher right behind. Run, jump and duck your way home with the harvest, then rebuild the farm. Free in your browser, no ads, no sign-up."><link rel="canonical" href="https://meowgli.app/en/games/meowgli-dash/"><link rel="alternate" hreflang="en" href="https://meowgli.app/en/games/meowgli-dash/"><link rel="alternate" hreflang="ru" href="https://meowgli.app/ru/games/meowgli-dash/"><link rel="alternate" hreflang="x-default" href="https://meowgli.app/en/games/meowgli-dash/"><meta property="og:title" content="Play Meowgli Dash — Free Kitten Runner, No Ads"><meta property="og:description" content="A kitten, lost lambs and a butcher right behind. Run, jump and duck your way home with the harvest, then rebuild the farm. Free in your browser, no ads, no sign-up."><meta property="og:url" content="https://meowgli.app/en/games/meowgli-dash/"><meta property="og:type" content="website"><meta property="og:site_name" content="Meowgli"><meta property="og:locale" content="en_US"><meta property="og:image" content="https://meowgli.app/games-media/meowgli-dash/og-en.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Play Meowgli Dash — Free Kitten Runner, No Ads"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@MeoraWorld"><link rel="icon" href="/assets/icon.jpg"><link rel="apple-touch-icon" href="/assets/icon.jpg"><meta name="theme-color" content="#71b0d9"><style>@font-face{font-family:Nunito;font-weight:600;font-display:swap;src:url(/games-media/fonts/nunito-600.woff2) format("woff2")} @font-face{font-family:Nunito;font-weight:900;font-display:swap;src:url(/games-media/fonts/nunito-900.woff2) format("woff2")} @font-face{font-family:Nunito;font-weight:600;font-display:swap;src:url(/games-media/fonts/nunito-600-eu.woff2) format("woff2");unicode-range:U+A1,U+AA,U+BA,U+BF-D6,U+D8-F6,U+F8-FF,U+152-153,U+178,U+201A,U+201E,U+2039-203A} @font-face{font-family:Nunito;font-weight:900;font-display:swap;src:url(/games-media/fonts/nunito-900-eu.woff2) format("woff2");unicode-range:U+A1,U+AA,U+BA,U+BF-D6,U+D8-F6,U+F8-FF,U+152-153,U+178,U+201A,U+201E,U+2039-203A} @view-transition{navigation:auto} ::view-transition-group(*){animation-duration:.42s;animation-timing-function:cubic-bezier(.3,.75,.15,1)} ::view-transition-old(scene),::view-transition-new(scene){width:100%;height:100%;object-fit:cover;object-position:50% 90%} [data-from=port] :is(.poster,.logo,.line,.go,.hud){view-transition-name:none!important} [data-from=port]::view-transition-old(root){animation:none;mix-blend-mode:normal} [data-from=port]::view-transition-new(root){animation:iris .56s cubic-bezier(.5,0,.2,1) both;mix-blend-mode:normal} @keyframes iris{from{clip-path:circle(var(--iris-r) at var(--iris-x) var(--iris-y))}to{clip-path:circle(150vmax at var(--iris-x) var(--iris-y))}} *,*::before,*::after{box-sizing:border-box} html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--deep)} body{margin:0;font:600 18px/1.5 Nunito,ui-rounded,system-ui,sans-serif;color:var(--deep-ink);background:var(--deep);-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent} h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0} ul,ol{list-style:none} a{color:inherit} img,picture,video{display:block} button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer} :focus-visible{outline:4px solid #fff;outline-offset:3px;box-shadow:0 0 0 8px #2a1a3a} .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap} .skip{position:fixed;left:12px;top:-90px;z-index:50;background:#fff6e2;color:#2a1a3a;padding:12px 18px;border-radius:14px;font-weight:900} .skip:focus{top:12px} .go{position:relative;display:grid;place-items:center;text-decoration:none;font-weight:900;line-height:1;color:var(--btn-ink);background:var(--btn);border-radius:var(--btn-r);box-shadow:var(--btn-sh);text-shadow:var(--btn-ts,none);user-select:none;-webkit-user-select:none;touch-action:manipulation;transition:transform .09s,filter .09s} .go:active,.go.dn,a:active>.act .go{transform:translateY(4px) scale(.985);filter:brightness(.94)} .go .fill{position:absolute;inset:0;overflow:hidden;border-radius:inherit;opacity:0;transition:opacity .2s} .go .fill i{position:absolute;inset:0;background:rgba(60,20,30,.18);transform:translateX(calc(var(--p,0)*100%));transition:transform .2s linear} .go.wait .fill{opacity:1} .go .badge{position:absolute;left:-14px;top:-32px;width:92px;height:auto} .go .t{position:relative;white-space:nowrap} .go.faced .t{padding-left:62px} .key{display:grid;place-items:center;width:46px;height:46px;border-radius:var(--key-r);background:var(--key);color:var(--key-ink);box-shadow:var(--key-sh);text-decoration:none;touch-action:manipulation;transition:transform .09s,filter .09s} .key:active{transform:translateY(2px) scale(.95);filter:brightness(.93)} .key svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round} @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}} .stage{position:relative;height:100vh;height:100lvh;overflow:hidden;background:var(--ground)} .poster,.poster img{position:absolute;inset:0;width:100%;height:100%} .poster{height:100vh;height:100svh;view-transition-name:scene} .poster img{object-fit:cover;object-position:var(--focus,50% 100%)} .game{position:absolute;left:0;top:0;width:100%;height:100vh;height:100svh;border:0;opacity:0;visibility:hidden;transition:opacity .18s} .cover{position:absolute;left:0;right:0;top:0;height:100vh;height:100svh;transition:opacity .3s} .cover .logo{view-transition-name:logo;position:absolute;left:50%;top:var(--logo-top,44px);width:var(--logo-w,min(94vw,430px,62vh));height:auto;transform:translateX(-50%)} .cover .line{view-transition-name:line;position:absolute;left:50%;top:var(--line-top,32vh);width:min(92vw,560px);transform:translateX(-50%);text-align:center;font-weight:900;font-size:min(5vw,22px);line-height:1.25;color:#fffbe9;text-shadow:0 2px 12px rgba(10,13,42,.8)} .cover .go{view-transition-name:go;position:absolute;left:50%;bottom:var(--go-bottom,60px);width:var(--go-w,min(282px,calc(100vw - 30px)));height:var(--go-h,78px);margin-left:calc(var(--go-w,min(282px,calc(100vw - 30px)))/-2);font-size:var(--go-size,33px);line-height:1} .teach{position:absolute;left:50%;top:var(--teach-top,54%);width:min(74vw,300px);aspect-ratio:6/5;transform:translate(-50%,-50%);opacity:0;transition:opacity .25s;pointer-events:none} .teach svg{display:block;width:100%;height:100%;overflow:visible} .teach path{fill:none;stroke-linecap:round;stroke-linejoin:round} .teach .way{stroke:var(--teach,#fff);stroke-width:13;filter:drop-shadow(0 2px 6px rgba(10,8,40,.5))} .teach .land{fill:var(--teach,#fff);fill-opacity:.62;stroke:#fff;stroke-width:5;opacity:0} .teach .tip circle{fill:#fff} .teach .tip circle:first-child{opacity:.4} .poster::after{content:"";position:absolute;inset:0;background:var(--deep);opacity:0;transition:opacity .3s} .lesson .poster::after{opacity:.16}.lesson .cover .line{text-wrap:balance} .lesson .teach{opacity:1} .second{position:absolute} .second img{display:block;width:100%;height:auto} .go.wait .t{font-size:.8em}.go.wait.faced .t{font-size:.66em} .go.wait .t::after{counter-reset:n var(--n,0);content:counter(n) "%";display:inline-block;width:2.5em;margin-left:.3em;text-align:left} .oops{position:absolute;left:50%;bottom:calc(var(--go-bottom,60px) + var(--go-h,78px) + 26px);transform:translateX(-50%);width:min(88vw,360px);padding:12px 16px;border-radius:16px;background:#fff6e2;color:#2a1a3a;text-align:center;font-weight:900;font-size:16px;line-height:1.3} .hud{view-transition-name:hud;position:absolute;left:12px;top:10px;display:flex;gap:8px;z-index:3;transition:opacity .2s,visibility .2s} .bar{position:absolute;left:0;right:0;top:0;height:100vh;height:100svh;z-index:3;pointer-events:none;display:flex;align-items:flex-end;justify-content:center;gap:6px;padding:0 8px 16px;opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .25s,visibility .25s,transform .35s cubic-bezier(.2,1.25,.4,1)} .bar>*{pointer-events:auto} .bar .key{width:50px;height:50px;margin-bottom:5px;flex:none;transition:transform .09s,filter .09s,opacity .2s,visibility .2s} [data-state=pause] .share{display:none} .next{display:flex;align-items:center;gap:9px;min-width:0;height:60px;padding:0 17px 0 5px;border-radius:30px;background:var(--next,#fff6e2);color:var(--next-ink,#2a1a3a);text-decoration:none;box-shadow:0 4px 0 rgba(0,0,0,.28),0 14px 34px rgba(10,6,30,.45);touch-action:manipulation;transition:transform .12s} .next:active{transform:translateY(3px)} .port{flex:none;width:50px;height:50px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 3px rgba(255,255,255,.9)} .port img{width:100%;height:100%;object-fit:cover;object-position:var(--port,50% 82%)} .next .say{min-width:0;display:grid;line-height:1.12} .next small{font-weight:600;font-size:14px;white-space:nowrap;opacity:.86} .next b{font-weight:900;font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis} [data-state=live] .game,[data-state=title] .game,[data-state=play] .game,[data-state=pause] .game,[data-state=end] .game,[data-state=home] .game{opacity:1;visibility:visible} :root:not([data-state=cover]) .cover{opacity:0;pointer-events:none;visibility:hidden;transition:opacity .12s .17s,visibility 0s .3s} [data-state=play] .hud,[data-state=home] .hud,[data-state=pause] .hud,[data-state=end] .hud{opacity:0;visibility:hidden} [data-state=pause] .bar,[data-state=end] .bar,[data-state=home] .bar{opacity:1;visibility:visible;transform:none} [data-state=home] .bar .key{opacity:0;visibility:hidden} :root[data-state=play],:root[data-state=home]{overflow:hidden;overscroll-behavior:none} :root[data-state=play] body,:root[data-state=home] body{overflow:hidden} @media (max-width:350px){.bar .share,[data-state=home] .bar .key{display:none}} @media (max-height:600px){.bar{padding-bottom:10px}.next{height:52px}.port{width:42px;height:42px}.bar .key{margin-bottom:1px}} .about{position:relative;background:var(--deep);color:var(--deep-ink);padding:0 0 56px} .turf{display:block;width:100%;height:64px;margin-top:-1px} .in{width:min(1040px,100% - 40px);margin:0 auto} .about .lead{font-weight:900;font-size:clamp(23px,3.1vw,34px);line-height:1.28;letter-spacing:-.005em;max-width:27em;padding:34px 0 6px;text-wrap:pretty} .about h2{font-weight:900;font-size:clamp(24px,2.6vw,32px);line-height:1.15;margin:52px 0 16px} .keys{display:grid;gap:10px 28px;grid-template-columns:auto 1fr;align-items:center;width:fit-content;max-width:100%} .keys dt{font-weight:900} .keys dt kbd{font:inherit;display:inline-block;padding:3px 12px 5px;border-radius:12px;background:var(--key);color:var(--key-ink);box-shadow:0 3px 0 rgba(0,0,0,.3)} .k-keys{display:none} @media (hover:hover) and (pointer:fine){.k-keys{display:block}.k-phone{display:none}} .rows{display:grid;gap:0} .rows li{display:grid;grid-template-columns:minmax(150px,1fr) minmax(150px,1fr) 2.4fr;gap:4px 24px;padding:13px 0;border-top:2px solid color-mix(in srgb,currentColor 16%,transparent);align-items:baseline} .rows b{font-weight:900;font-size:20px} .rows i{font-style:normal;opacity:.82} .tips{display:grid;gap:14px;margin-top:34px;max-width:40em} .tips li{padding-left:30px;position:relative} .tips li::before{content:"";position:absolute;left:2px;top:.42em;width:15px;height:13px;background:var(--btn-flat);-webkit-mask:var(--paw) center/contain no-repeat;mask:var(--paw) center/contain no-repeat} .more{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))} .strip{position:relative;display:block;height:210px;border-radius:30px;overflow:hidden;color:#fff;text-decoration:none;isolation:isolate;transition:transform .15s} .strip:active{transform:scale(.985)} .strip picture,.strip picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--strip,50% 88%);z-index:-1} .strip .logo{position:absolute;left:18px;top:14px;height:84px;width:auto;max-width:70%;object-fit:contain;object-position:0 0} .strip .title{position:absolute;left:22px;right:22px;bottom:16px;font-weight:900;font-size:24px;line-height:1.1;text-shadow:0 2px 10px rgba(20,8,30,.7),0 0 2px rgba(20,8,30,.6)} .small{margin-top:46px;font-size:16px;max-width:46em} .small a{text-underline-offset:3px} .foot{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:20px;font-size:16px} .foot a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:3px} @media (max-width:640px){.rows li{grid-template-columns:1fr auto}.rows p{grid-column:1/-1}.about h2{margin-top:44px}.in{width:calc(100% - 36px)}}</style><style>:root{--fx:0.0375;--fy:0.0776;--fw:0.9051;--fe:21.7298;--fh:12.4164;}@media(min-width:700px){:root{--fx:0.0375;--fy:0.0776;--fw:0.9051;--fe:21.7298;--fh:12.4164;}}:root{--lw:min(94vw,430px,62svh);--lt:44px} .cover .logo{left:calc(50% - var(--lw)/2 + var(--fx)*var(--lw));top:calc(var(--lt) + var(--fy)*var(--lw));width:calc(var(--fw)*var(--lw));transform:none} .cover .line{top:calc(var(--lt) + var(--lw)*.485 + 8px);width:96vw;-webkit-text-stroke:6px #3b2340;paint-order:stroke fill;text-shadow:none} .cover .go{--go-bottom:60px;font-size:35px} @media (min-width:760px){:root{--lw:min(560px,64svh);--lt:12px}.cover .line{width:560px;font-size:23px}} @media (max-height:480px) and (min-width:600px){.cover .go{left:auto;right:30px;margin:0;bottom:76px}} @media (orientation:landscape) and (max-height:480px){.bar{justify-content:flex-start;padding:0 14px 14px}}</style><script>addEventListener('pagereveal', e => {
+let at = null;
+try { at = JSON.parse(sessionStorage.getItem('iris')); sessionStorage.removeItem('iris'); } catch {  }
+if (!e.viewTransition || !at) return;
+const root = document.documentElement;
+['x', 'y', 'r'].forEach((k, i) => root.style.setProperty('--iris-' + k, at[i] + 'px'));
+root.dataset.from = 'port';
+e.viewTransition.finished.finally(() => { delete root.dataset.from; });
+});</script><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://meoraworld.com/#organization","name":"MEORA","url":"https://meoraworld.com/","sameAs":["https://x.com/MeoraWorld"]},{"@type":"WebSite","@id":"https://meowgli.app/#website","name":"Meowgli","url":"https://meowgli.app/","publisher":{"@id":"https://meoraworld.com/#organization"}},{"@type":["VideoGame","WebApplication"],"@id":"https://meowgli.app/en/games/meowgli-dash/#game","name":"Meowgli Dash","url":"https://meowgli.app/en/games/meowgli-dash/","description":"A kitten, lost lambs and a butcher right behind. Run, jump and duck your way home with the harvest, then rebuild the farm. Free in your browser, no ads, no sign-up.","inLanguage":"en","image":["https://meowgli.app/games-media/meowgli-dash/og-en.jpg","https://meowgli.app/games-media/meowgli-dash/square-512.webp"],"genre":["Runner","Family"],"gamePlatform":["Web browser","iPhone","iPad","Android","PC","Mac"],"applicationCategory":"GameApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript and WebGL","playMode":"https://schema.org/SinglePlayer","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"datePublished":"2026-12-23","dateModified":"2026-12-23","publisher":{"@id":"https://meoraworld.com/#organization"},"author":{"@id":"https://meoraworld.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Meowgli","item":"https://meowgli.app/en/"},{"@type":"ListItem","position":2,"name":"Games","item":"https://meowgli.app/en/games/"},{"@type":"ListItem","position":3,"name":"Meowgli Dash","item":"https://meowgli.app/en/games/meowgli-dash/"}]}]}</script></head><body><a class="skip" href="#about">Skip the game</a><main><section class="stage" aria-label="Meowgli Dash"><picture class="poster"><source media="(min-aspect-ratio:5/4) and (max-height:520px)" type="image/avif" srcset="/games-media/meowgli-dash/low-1704.avif 1704w" sizes="100vw"><source media="(min-aspect-ratio:5/4) and (max-height:520px)" type="image/webp" srcset="/games-media/meowgli-dash/low-1704.webp 1704w" sizes="100vw"><source media="(min-aspect-ratio:5/4)" type="image/avif" srcset="/games-media/meowgli-dash/wide-1440.avif 1440w, /games-media/meowgli-dash/wide-2160.avif 2160w" sizes="100vw"><source media="(min-aspect-ratio:5/4)" type="image/webp" srcset="/games-media/meowgli-dash/wide-1440.webp 1440w, /games-media/meowgli-dash/wide-2160.webp 2160w" sizes="100vw"><source media="(min-aspect-ratio:3/5)" type="image/avif" srcset="/games-media/meowgli-dash/half-1080.avif 1080w" sizes="100vw"><source media="(min-aspect-ratio:3/5)" type="image/webp" srcset="/games-media/meowgli-dash/half-1080.webp 1080w" sizes="100vw"><source type="image/avif" srcset="/games-media/meowgli-dash/tall-600.avif 600w, /games-media/meowgli-dash/tall-900.avif 900w, /games-media/meowgli-dash/tall-1200.avif 1200w" sizes="max(100vw,60vh)"><img src="/games-media/meowgli-dash/tall-600.webp" srcset="/games-media/meowgli-dash/tall-600.webp 600w, /games-media/meowgli-dash/tall-900.webp 900w, /games-media/meowgli-dash/tall-1200.webp 1200w" sizes="max(100vw,60vh)" width="1200" height="2001" alt="" decoding="async" fetchpriority="high"></picture><iframe class="game" title="Meowgli Dash" allow="autoplay; fullscreen; gamepad"></iframe><div class="cover"><h1><picture><img class="logo" src="/games-media/meowgli-dash/logo-en.webp" width="860" height="402" alt="Meowgli Dash"></picture></h1><div class="teach" aria-hidden="true"><svg viewBox="0 0 240 200"><path class="land"/><path class="way"/><g class="tip"><circle r="25"/><circle r="14"/></g></svg></div><p class="line">Save the lambs, fix the windmill!</p><a class="go faced" href="/play/meowgli-dash/en/?v=ccea6649"><span class="fill"><i></i></span><img class="badge" src="/games-media/meowgli-dash/badge.webp" width="260" height="270" alt=""><span class="t">Let’s run!</span></a></div><nav class="hud" aria-label="Games"><a class="key" href="/en/games/" aria-label="All games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.2 12 4l8 7.2M6.4 9.6V20h11.2V9.6M10 20v-5.4h4V20"/></svg></a><a class="key" href="#about" aria-label="About the game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v6.4M12 6.6v.1"/></svg></a><button class="key full" type="button" aria-label="Full screen" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></nav><div class="bar"><a class="key" href="/en/games/" aria-label="All games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.2 12 4l8 7.2M6.4 9.6V20h11.2V9.6M10 20v-5.4h4V20"/></svg></a><a class="next" data-world href="/en/games/loopy-surfers/#play" data-src="/play/loopy-surfers/en/?v=fbcf3678 /play/loopy-surfers/fbcf3678/surfers-KMELFO4C.bin" style="--next:#ffffff;--next-ink:#06304a"><span class="port"><img src="/games-media/loopy-surfers/square-160.webp" width="160" height="160" alt="" loading="lazy"></span><span class="say"><small>Draw a loop</small><b>Loopy Surfers</b></span></a><button class="key share" type="button" aria-label="Challenge a friend"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.6M7.6 7.6 12 3.4l4.4 4.2M7 11H5.4v9h13.2v-9H17"/></svg></button></div></section></main><section class="about" id="about" style='--paw:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 30 26%27%3E%3Cellipse cx=%2715%27 cy=%2718%27 rx=%278%27 ry=%277%27/%3E%3Cellipse cx=%274%27 cy=%2711%27 rx=%273.4%27 ry=%274.4%27/%3E%3Cellipse cx=%2711%27 cy=%275%27 rx=%273.4%27 ry=%274.6%27/%3E%3Cellipse cx=%2719%27 cy=%275%27 rx=%273.4%27 ry=%274.6%27/%3E%3Cellipse cx=%2726%27 cy=%2711%27 rx=%273.4%27 ry=%274.4%27/%3E%3C/svg%3E")'><svg class="turf" viewBox="0 0 1440 64" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><ellipse cx="848" cy="55" rx="10" ry="4" fill="#fff3df" opacity=".18"/><ellipse cx="1322" cy="58" rx="5" ry="3" fill="#fff3df" opacity=".14"/><ellipse cx="795" cy="55" rx="4" ry="4" fill="#fff3df" opacity=".10"/><ellipse cx="310" cy="57" rx="10" ry="3" fill="#fff3df" opacity=".18"/><ellipse cx="755" cy="52" rx="11" ry="5" fill="#fff3df" opacity=".14"/><ellipse cx="1109" cy="53" rx="8" ry="4" fill="#fff3df" opacity=".18"/><ellipse cx="864" cy="50" rx="9" ry="5" fill="#fff3df" opacity=".18"/><ellipse cx="197" cy="58" rx="5" ry="3" fill="#fff3df" opacity=".14"/><ellipse cx="878" cy="53" rx="11" ry="5" fill="#fff3df" opacity=".10"/><ellipse cx="401" cy="56" rx="10" ry="4" fill="#fff3df" opacity=".14"/><ellipse cx="843" cy="58" rx="5" ry="4" fill="#fff3df" opacity=".18"/><ellipse cx="1195" cy="53" rx="9" ry="5" fill="#fff3df" opacity=".18"/><ellipse cx="832" cy="56" rx="5" ry="4" fill="#fff3df" opacity=".14"/><ellipse cx="1378" cy="57" rx="9" ry="3" fill="#fff3df" opacity=".14"/><ellipse cx="415" cy="56" rx="5" ry="3" fill="#fff3df" opacity=".10"/><ellipse cx="289" cy="59" rx="7" ry="5" fill="#fff3df" opacity=".18"/><ellipse cx="782" cy="53" rx="6" ry="4" fill="#fff3df" opacity=".18"/><ellipse cx="1358" cy="60" rx="6" ry="4" fill="#fff3df" opacity=".10"/><ellipse cx="959" cy="50" rx="10" ry="4" fill="#fff3df" opacity=".10"/><ellipse cx="424" cy="60" rx="7" ry="5" fill="#fff3df" opacity=".10"/><ellipse cx="84" cy="50" rx="9" ry="4" fill="#fff3df" opacity=".18"/><ellipse cx="974" cy="51" rx="5" ry="3" fill="#fff3df" opacity=".18"/><ellipse cx="325" cy="54" rx="5" ry="3" fill="#fff3df" opacity=".10"/><ellipse cx="1249" cy="59" rx="5" ry="3" fill="#fff3df" opacity=".10"/><ellipse cx="1319" cy="51" rx="4" ry="5" fill="#fff3df" opacity=".10"/><ellipse cx="768" cy="57" rx="4" ry="3" fill="#fff3df" opacity=".14"/><path d="M0 0H1440V38Q1429 51 1415 32Q1379 41 1365 27Q1336 48 1322 31Q1305 56 1291 35Q1264 54 1250 34Q1198 43 1184 28Q1152 40 1138 26Q1102 55 1088 34Q1061 52 1047 32Q1007 42 993 27Q971 44 957 29Q910 50 896 31Q872 44 858 29Q830 55 816 34Q800 55 786 34Q761 45 747 29Q707 50 693 31Q666 53 652 33Q629 50 615 31Q582 42 568 27Q536 56 522 35Q506 50 492 31Q448 44 434 28Q412 54 398 34Q373 41 359 27Q325 47 311 30Q285 51 271 32Q235 52 221 32Q204 52 190 32Q174 57 160 35Q134 53 120 33Q75 45 61 29Q49 44 35 29Q-12 54 -26 33L0 20Z" fill="#4f7a2a"/><path d="M0 0H1440V30Q1435 41 1415 23Q1385 31 1365 18Q1342 38 1322 22Q1311 46 1291 26Q1270 44 1250 25Q1204 33 1184 19Q1158 30 1138 17Q1108 45 1088 25Q1067 42 1047 23Q1013 32 993 18Q977 34 957 20Q916 40 896 22Q878 34 858 20Q836 45 816 25Q806 45 786 25Q767 35 747 20Q713 40 693 22Q672 43 652 24Q635 40 615 22Q588 32 568 18Q542 46 522 26Q512 40 492 22Q454 34 434 19Q418 44 398 25Q379 31 359 18Q331 37 311 21Q291 41 271 23Q241 42 221 23Q210 42 190 23Q180 47 160 26Q140 43 120 24Q81 35 61 20Q55 34 35 20Q-6 44 -26 24L0 12Z" fill="#6f9a35"/></svg><div class="in"><p class="lead">The Butcher let the lambs out, the windmill has lost its sails and the garden is bare. Meowgli grabs a basket and runs for it. Whatever you carry home rebuilds the farm, and every rebuilt corner changes the next run.</p><h2>How to play</h2><dl class="keys"><dt class="k-phone"><kbd>Swipe left or right</kbd></dt><dd class="k-phone">dodge</dd><dt class="k-phone"><kbd>Swipe up</kbd></dt><dd class="k-phone">jump</dd><dt class="k-phone"><kbd>Swipe down</kbd></dt><dd class="k-phone">duck</dd><dt class="k-phone"><kbd>Drag on the farm</kbd></dt><dd class="k-phone">walk</dd><dt class="k-keys"><kbd>← →</kbd></dt><dd class="k-keys">dodge</dd><dt class="k-keys"><kbd>↑ or Space</kbd></dt><dd class="k-keys">jump</dd><dt class="k-keys"><kbd>↓</kbd></dt><dd class="k-keys">duck</dd><dt class="k-keys"><kbd>E</kbd></dt><dd class="k-keys">call Bagel</dd><dt class="k-keys"><kbd>Esc</kbd></dt><dd class="k-keys">pause</dd><dt class="k-keys"><kbd>M</kbd></dt><dd class="k-keys">sound</dd></dl><ul class="tips"><li>Fifteen finds in a row double your streak, forty triple it.</li><li>Hitting a crate costs a tenth of the basket. Getting caught costs almost a third.</li><li>The whole farm takes four to six runs, about a minute each.</li></ul><h2>What each repair gives you</h2><ul class="rows"><li><b>Garden bed</b><i>30 carrots</i><p>Three golden carrots on the road, ten points of harvest each</p></li><li><b>Windmill</b><i>80 wheat</i><p>Wheat counts double and the cows come home</p></li><li><b>Bagel’s house</b><i>120 carrots, 100 apples</i><p>Whistle, and a ram carries you through everything for eight seconds</p></li><li><b>Chester’s shop</b><i>450 wheat, 180 apples</i><p>Every run starts with a magnet horseshoe</p></li><li><b>Farm fair</b><i>500 wheat, 300 carrots, 200 apples</i><p>Lanterns, fireworks, and your streak starts at ×2</p></li></ul><h2>More games</h2><div class="more"><a class="strip" data-world="loopy-surfers" href="/en/games/loopy-surfers/"><picture><source type="image/avif" srcset="/games-media/loopy-surfers/wide-1440.avif 1440w, /games-media/loopy-surfers/wide-2160.avif 2160w" sizes="(min-width:700px) 520px, 100vw"><img src="/games-media/loopy-surfers/wide-1440.webp" srcset="/games-media/loopy-surfers/wide-1440.webp 1440w, /games-media/loopy-surfers/wide-2160.webp 2160w" sizes="(min-width:700px) 520px, 100vw" width="2160" height="1350" alt="" decoding="async" loading="lazy"></picture><img class="logo" src="/games-media/loopy-surfers/logo-en.webp" width="860" height="258" alt="Loopy Surfers" loading=lazy><span class="title">Draw a loop</span></a><a class="strip" data-world="magic-cannon" href="/en/games/magic-cannon/"><picture><source type="image/avif" srcset="/games-media/magic-cannon/wide-1440.avif 1440w, /games-media/magic-cannon/wide-2160.avif 2160w" sizes="(min-width:700px) 520px, 100vw"><img src="/games-media/magic-cannon/wide-1440.webp" srcset="/games-media/magic-cannon/wide-1440.webp 1440w, /games-media/magic-cannon/wide-2160.webp 2160w" sizes="(min-width:700px) 520px, 100vw" width="2160" height="1350" alt="" decoding="async" loading="lazy"></picture><img class="logo" src="/games-media/magic-cannon/logo-en.webp" width="638" height="340" alt="Magic Cannon" loading=lazy><span class="title">Draw the sign</span></a><a class="strip" style="--strip:50% 34%" href="https://meowglibooks.com/en/#free"><picture><source type="image/avif" srcset="/games-media/story/tall-590.avif 590w, /games-media/story/tall-1060.avif 1060w" sizes="100vw"><img src="/games-media/story/tall-590.webp" srcset="/games-media/story/tall-590.webp 590w, /games-media/story/tall-1060.webp 1060w" sizes="100vw" width="1060" height="1484" alt="" decoding="async" loading=lazy></picture><span class="title">Bedtime Stories</span></a></div><p class="small">Made by <a href="https://meoraworld.com/en/">MEORA</a>, a small independent studio. The game is free, has no ads, asks for no account and tracks nobody. We count plays, not players. Your farm and your best haul are kept in this browser, on this device.</p><footer class="foot"><a href="/en/games/">Games</a><a href="/en/">Meowgli</a><a href="https://meowglibooks.com/en/">Books</a><a href="/en/privacy/">Privacy</a><a href="/en/support/">Support</a><a href="https://meoraworld.com/en/">MEORA studio</a><a lang="ru" hreflang="ru" href="/ru/games/meowgli-dash/">Русский</a></footer></div></section><script id="game-data" type="application/json">{"src":"/play/meowgli-dash/en/?v=ccea6649","bytes":1960602,"name":"Meowgli Dash","url":"https://meowgli.app/en/games/meowgli-dash/","key":"meowgli-dash-1","play":"Let’s run!","loading":"Loading","fail":"The game didn’t load. Check the connection and tap again.","beat":"A friend got {n} here. Your turn!","share":"Play Meowgli Dash with me, free in the browser:","shareScore":"I got {n} in Meowgli Dash. Can you beat it?","next":[{"key":"surf.best","href":"/en/games/loopy-surfers/#play","src":"/play/loopy-surfers/en/?v=fbcf3678 /play/loopy-surfers/fbcf3678/surfers-KMELFO4C.bin","name":"Loopy Surfers","small":"Draw a loop","img":"/games-media/loopy-surfers/square-160.webp","bg":"#ffffff","ink":"#06304a"},{"key":"mp_best","href":"/en/games/magic-cannon/#play","src":"/play/magic-cannon/en/?v=b29c0688","name":"Magic Cannon","small":"Draw the sign","img":"/games-media/magic-cannon/square-160.webp","bg":"#1f1c58","ink":"#fff3df"},{"key":"","href":"https://meowglibooks.com/en/#free","src":"","name":"Bedtime Stories","small":"Sunset on the farm","img":"/games-media/story/square-160.webp","bg":"#fff1dc","ink":"#4a2140"}],"ready":"READY","start":".btn.main","states":{"pause":".menu.on","title":"#ui[data-m=title]","end":".recap.on","home":"#ui[data-m=farm]"},"fit":"@media (orientation:portrait),(min-height:481px){#ui[data-m=farm]{--b:84px}#ui[data-m=farm] .recap{--b:18px}#ui[data-m=farm] .recap.on{transform:translate(-50%,-66px)}}@media (min-width:760px) and (min-height:481px){#ui[data-m=farm] .recap.on{transform:translateY(-66px)}}@media (orientation:portrait) and (max-height:600px){#ui[data-m=farm]{--b:78px}#ui[data-m=farm] .recap.on{transform:translate(-50%,-50px)}#ui[data-m=farm] .main[data-m=big]{zoom:.86}}@media (orientation:portrait) and (max-height:480px){#ui[data-m=farm] .main[data-m=big]{left:50%;right:auto;margin-left:calc(var(--w)/-2);zoom:.78}}@media (orientation:landscape) and (max-height:480px){#ui[data-m=farm] .recap{left:auto;right:26px}}","teach":{"ways":["M52 100H188","M120 168V38","M120 38V168"],"phone":["Swipe to dodge","Swipe up to jump","Swipe down to duck"],"keys":["← → to dodge","↑ to jump","↓ to duck"]}}</script><script>function meowgliCount(game) {
+const url = 'https://meowgli-count.pages.dev/c';
+if (!/(^|\.)meowgli\.app$/.test(location.hostname)) return { go() {}, round() {} };
+const known = ['x', 'reddit', 'youtube', 'tiktok', 'instagram', 'telegram', 'google', 'ilovewebgames', 'foundplay', 'friend', 'site', 'direct', 'other'];
+const hosts = [['x', /^(t\.co|(.+\.)?(x|twitter)\.com)$/], ['reddit', /(^|\.)reddit\.com$/], ['youtube', /(^|\.)(youtube\.com|youtu\.be)$/],
+['tiktok', /(^|\.)tiktok\.com$/], ['instagram', /(^|\.)instagram\.com$/], ['telegram', /(^|\.)(t\.me|telegram\.org)$/], ['google', /(^|\.)google\.[a-z.]+$/],
+['ilovewebgames', /(^|\.)ilovewebgames\.com$/], ['foundplay', /(^|\.)foundplay\.io$/], ['site', /(^|\.)(meowgli\.app|meowglibooks\.com|meoraworld\.com)$/]];
+const source = () => {
+const query = new URLSearchParams(location.search);
+const tag = query.get('s') || query.get('utm_source');
+if (known.includes(tag)) return tag;
+if (query.get('beat') > 0) return 'friend';
+if (!document.referrer) return 'direct';
+try {
+const from = new URL(document.referrer), host = from.hostname;
+if (host === location.hostname && /\/games\//.test(from.pathname)) return 'inside';
+return (hosts.find(([, re]) => re.test(host)) || ['other'])[0];
+} catch { return 'other'; }
+};
+const today = new Date().toLocaleDateString('sv');
+let first = null;
+try { first = localStorage.getItem('mc.first'); } catch {}
+const base = { g: game, s: source(), d: matchMedia('(pointer: coarse)').matches ? 'phone' : 'desktop', b: first && first !== today ? 1 : 0 };
+const send = (e, more) => navigator.sendBeacon(url, JSON.stringify({ ...base, e, ...more }));
+let started = 0, rounds = 0, left = false;
+const bye = () => {
+if (!started || left) return;
+left = true;
+send('bye', { r: rounds, m: Math.round((Date.now() - started) / 60000) });
+};
+addEventListener('pagehide', bye);
+addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') bye(); });
+send('open');
+return {
+go() {
+if (started) return;
+started = Date.now();
+try { if (!first) localStorage.setItem('mc.first', today); } catch {}
+send('go');
+},
+round() {
+rounds += 1;
+if (rounds === 1) send('fin');
+if (rounds === 4) send('more');
+},
+};
+}
+{
+const quiet = document.documentElement.hidden || navigator.globalPrivacyControl || navigator.doNotTrack === '1', here = new URL(location.href);
+self.tally = quiet ? null : meowgliCount('meowgli-dash');
+if (here.searchParams.has('s') && !document.documentElement.hidden) { here.searchParams.delete('s'); history.replaceState(null, '', here); }
+}</script><script>(() => {
+const doc = document, root = doc.documentElement, $ = s => doc.querySelector(s);
+const D = JSON.parse($('#game-data').textContent);
+const stage = $('.stage'), frame = $('.game'), go = $('.cover .go'), text = $('.cover .go .t'), next = $('.next');
+const light = !!navigator.connection?.saveData;
+const saved = key => { try { return localStorage.getItem(key); } catch { return null; } };
+let win = null, loading = false, live = false, want = location.hash === '#play' ? D.start || true : null, idle = 0;
+const beat = +(new URLSearchParams(location.search).get('beat') || 0);
+const line = $('.cover .line');
+if (beat > 0 && beat < 1e7) line.textContent = D.beat.replace('{n}', beat.toLocaleString(root.lang) + (D.unit || ''));
+if (location.hash === '#play') history.replaceState(null, '', location.pathname + location.search);
+const state = name => {
+if (root.dataset.state === name) return;
+root.dataset.state = name;
+if (name === 'play') self.tally?.go(); // свой счётчик, если он включён в site.json: начали, доиграли партию
+if (name === 'end') self.tally?.round();
+if (name === 'pause' || name === 'end' || name === 'home') { offer(); warm(); }
+};
+const progress = p => { const now = Math.min(1, p) * .96; go.style.setProperty('--p', now); go.style.setProperty('--n', Math.floor(now * 100)); };
+const waiting = on => { go.classList.toggle('wait', on); go.setAttribute('aria-busy', on); text.textContent = on ? D.loading : D.play; lesson(on); };
+const way = $('.teach .way'), tip = $('.teach .tip'), land = $('.teach .land'), said = line.textContent;
+const words = D.teach && (matchMedia('(hover:hover) and (pointer:fine)').matches && D.teach.keys || D.teach.phone);
+let step = -1, since = 0, later = 0, run = 0;
+function lesson(on) {
+if (!words) return;
+clearTimeout(later); cancelAnimationFrame(run);
+if (on) later = setTimeout(() => { root.classList.add('lesson'); step = -1; run = requestAnimationFrame(draw); }, 350);
+else { root.classList.remove('lesson'); line.textContent = said; }
+}
+function draw(now) {
+const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+if (step < 0 || now - since > 2100) {
+step = (step + 1) % words.length; since = now;
+line.textContent = words[step];
+const s = D.teach.ways[step % D.teach.ways.length];
+way.setAttribute('d', s); land.setAttribute('d', /z$/i.test(s) ? s : '');
+way.style.strokeDasharray = way.getTotalLength();
+}
+const t = calm ? 1500 : now - since, k = Math.min(1, Math.max(0, (t - 250) / 950)), e = k * k * (3 - 2 * k), size = way.getTotalLength(), at = way.getPointAtLength(size * e);
+way.style.strokeDashoffset = size * (1 - e);
+land.style.opacity = k < 1 ? 0 : Math.min(1, (t - 1200) / 180);
+way.parentNode.style.opacity = Math.min(1, t / 200, Math.max(0, (2100 - t) / 200));
+tip.setAttribute('transform', `translate(${at.x} ${at.y}) scale(${1 + .25 * Math.max(0, 1 - t / 250) + .25 * Math.min(1, Math.max(0, (t - 1200) / 200))})`);
+run = requestAnimationFrame(draw);
+}
+let got = 0, heard = 0;
+const count = n => { got += n; heard = performance.now(); progress(got / D.bytes); };
+async function load() {
+if (loading) return;
+loading = true; got = 0;
+$('.oops')?.remove();
+try {
+let far = !!D.far, parts;
+try { parts = await bytes(D.far || D.src, far && PATIENCE); } catch (e) { if (!far) throw e; far = false; parts = await bytes(D.src); }
+if (D.files) parts.unshift(`<!doctype html><base href="${folder(far)}"><script>parent.gameFiles(self)<\/script>`);
+window.gameFiles = w => listen(w, far);
+frame.addEventListener('load', attach, { once: true });
+frame.src = URL.createObjectURL(new Blob(parts, { type: 'text/html' }));
+} catch { fail(); }
+}
+const PATIENCE = 6000, folder = far => new URL(far ? D.farFiles : D.files, location.href).href;
+function listen(w, far) {
+const get = w.fetch.bind(w), late = () => new Promise((_, no) => setTimeout(no, PATIENCE));
+w.fetch = async (what, how) => {
+const full = new URL(what, w.document.baseURI).href;
+let reply = null;
+if (far) reply = await Promise.race([get(full, how), late()]).catch(() => null);
+if (!reply?.ok) reply = await get(full.replace(folder(far), folder(false)), how);
+if (!reply.ok || !reply.body) return reply;
+return new w.Response(reply.body.pipeThrough(new w.TransformStream({ transform(part, out) { count(part.length); out.enqueue(part); } })), reply);
+};
+}
+async function bytes(url, patience) {
+const stop = new AbortController(), parts = [];
+let timer = 0, mine = 0;
+const alive = () => { clearTimeout(timer); if (patience) timer = setTimeout(() => stop.abort(), patience); };
+try {
+alive();
+const reply = await fetch(url, { signal: stop.signal });
+if (!reply.ok) throw new Error(reply.status);
+const reader = reply.body?.getReader?.();
+if (reader) for (;;) {
+alive();
+const { done, value } = await reader.read();
+if (done) break;
+parts.push(value);
+mine += value.length;
+count(value.length);
+} else parts.push(await reply.arrayBuffer());
+return parts;
+} catch (e) { count(-mine); throw e; } finally { clearTimeout(timer); }
+}
+function fail() {
+loading = false; want = null; waiting(false); progress(0);
+const p = doc.createElement('p');
+p.className = 'oops'; p.setAttribute('role', 'alert'); p.textContent = D.fail;
+$('.cover').append(p);
+}
+function attach() {
+win = frame.contentWindow;
+if (D.fit) { const s = win.document.createElement('style'); s.textContent = D.fit; win.document.head.append(s); }
+const patience = D.gl && !doc.createElement('canvas').getContext('webgl2') ? 2000 : 3e4;
+heard = performance.now();
+const wait = () => {
+const ok = !D.ready ? 1 : /^[#.]/.test(D.ready) ? !!win.document.querySelector(D.ready) : win[D.ready];
+if (!ok && performance.now() - heard < patience) return setTimeout(wait, 50);
+if (ok > 0) hold();
+live = true;
+waiting(false);
+state('title');
+if (ok > 0 && want) setTimeout(start, 300, want);
+setInterval(look, 200);
+};
+wait();
+}
+function start(what) {
+if (typeof what === 'string') win.document.querySelector(what)?.click();
+frame.focus({ preventScroll: true });
+win.focus();
+}
+function look() {
+if (!D.states) return;
+let now = 'play';
+for (const name in D.states) if (win.document.querySelector(D.states[name])) { now = name; break; }
+state(now);
+}
+function hold() {
+const raf = win.requestAnimationFrame.bind(win);
+let held = false, queue = [];
+win.requestAnimationFrame = fn => held ? (queue.push(fn), 0) : raf(fn);
+new IntersectionObserver(([e]) => {
+held = !e.isIntersecting;
+if (!held) queue.splice(0).forEach(fn => raf(fn));
+}, { threshold: .1 }).observe(stage);
+if (!D.states) {
+const busy = () => { state('play'); clearTimeout(idle); idle = setTimeout(() => state('title'), 6000); };
+for (const type of ['pointerdown', 'keydown']) win.addEventListener(type, busy, true);
+}
+}
+const play = what => { want = what || true; if (live) return start(what); waiting(true); load(); };
+$('.cover').addEventListener('click', e => { if (e.target.closest('.oops')) return; e.preventDefault(); play(e.target.closest('.second') ? D.second : D.start); });
+let offered = false;
+function offer() {
+if (offered || !next) return;
+offered = true;
+const fresh = D.next.find(n => n.key && saved(n.key) === null);
+let pick = fresh;
+if (!pick) {
+const rest = [...D.next.filter(n => !n.key), ...D.next.filter(n => n.key)];
+let turn = 0;
+try { turn = +sessionStorage.getItem('turn') || 0; sessionStorage.setItem('turn', turn + 1); } catch {  }
+pick = rest[turn % rest.length];
+}
+if (!pick) return;
+next.href = pick.href;
+next.dataset.src = pick.src || '';
+next.style.setProperty('--next', pick.bg);
+next.style.setProperty('--next-ink', pick.ink);
+next.querySelector('img').src = pick.img;
+next.querySelector('small').textContent = pick.small;
+const name = next.querySelector('b');
+name.textContent = pick.name;
+const text = doc.createRange();
+text.selectNodeContents(name);
+const room = name.getBoundingClientRect().width / text.getBoundingClientRect().width; // длинное имя становится мельче, а не обрывается
+if (room < 1) name.style.fontSize = Math.max(13, Math.floor(175 * room) / 10) + 'px';
+next.ariaLabel = `${pick.small}: ${pick.name}`;
+}
+let warmed = false;
+function warm() {
+if (warmed || light || !next?.dataset.src) return;
+warmed = true;
+setTimeout(() => next.dataset.src.split(' ').forEach(url => fetch(url, { priority: 'low' }).catch(() => {})), 800);
+}
+const share = $('.share');
+if (share) share.addEventListener('click', async () => {
+const shown = D.score && win?.document.querySelector(D.score)?.textContent;
+const raw = shown && (D.unit ? shown.replace(',', '.').replace(/[^\d.]/g, '') : shown.replace(/\D/g, ''));
+const n = +raw || +saved(D.key) || 0;
+const url = new URL(D.url); if (n) url.searchParams.set('beat', n);
+const words = (n ? D.shareScore : D.share).replace('{n}', n.toLocaleString(root.lang) + (D.unit || ''));
+try {
+if (navigator.share) await navigator.share({ title: D.name, text: words, url: url.href });
+else { await navigator.clipboard.writeText(`${words} ${url.href}`); share.classList.add('done'); setTimeout(() => share.classList.remove('done'), 1600); }
+} catch {  }
+});
+const full = $('.full');
+if (full && doc.fullscreenEnabled) {
+full.hidden = false;
+full.addEventListener('click', () => doc.fullscreenElement ? doc.exitFullscreen() : stage.requestFullscreen().catch(() => {}));
+}
+const layers = ['.poster', '.cover .logo', '.cover .line', '.cover .go', '.hud'].map($);
+doc.addEventListener('click', e => {
+const link = e.target.closest?.('a[data-world]');
+if (!link) return;
+for (const el of layers) el.style.viewTransitionName = 'none';
+const at = (link.querySelector('.port') || link).getBoundingClientRect();
+try { sessionStorage.setItem('iris', JSON.stringify([at.left + at.width / 2, at.top + at.height / 2, Math.min(at.width, at.height) / 2])); } catch {  }
+});
+if (want) { waiting(true); load(); }
+else if (!light) doc.readyState === 'complete' ? load() : addEventListener('load', () => setTimeout(load, 60));
+addEventListener('pageshow', e => { if (e.persisted) for (const el of layers) el.style.viewTransitionName = ''; });
+})();</script></body></html>

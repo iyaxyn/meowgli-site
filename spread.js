@@ -23,6 +23,7 @@
     stopAudio();
     const lang = select.value, book = data[lang], page = book.pages[index];
     q('spread-image').src = page.image;
+    document.querySelector('.demo-link').href = 'https://meowglibooks.com/' + lang + '/'; // читать дальше — на языке, выбранном в демо
     q('spread-title').textContent = book.title;
     q('spread-heading').textContent = page.heading;
     text.lang = lang === 'pt' ? 'pt-BR' : lang;
