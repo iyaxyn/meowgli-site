@@ -13,17 +13,19 @@ a { text-underline-offset:.2em; }
 .langs { margin-left:auto; }
 .menu a,.langs a { display:flex; min-height:44px; align-items:center; justify-content:center; text-decoration:none; padding:0 10px; color:var(--on-dark-muted); border-radius:99px; font-size:14px; }
 .menu a[aria-current],.langs a[aria-current] { background:var(--obsidian-3); color:white; box-shadow:inset 0 0 0 1px var(--line-dark-strong); }
-.menu a.out { color:var(--on-dark); box-shadow:inset 0 0 0 1px var(--line-dark-strong); margin-left:4px; }
+.out { display:flex; min-height:44px; align-items:center; padding:0 14px; border-radius:99px; font-size:14px; text-decoration:none; white-space:nowrap; color:var(--on-dark); box-shadow:inset 0 0 0 1px var(--line-dark-strong); }
+.language-menu .short { display:none; }
 .langs a { font-size:12px; padding:0 7px; }
 .book-hero { padding:clamp(36px,5vw,72px) 0 clamp(40px,5vw,80px); }
 .book-hero-grid { display:grid; grid-template-columns:minmax(0, .86fr) minmax(0,1.14fr); align-items:center; gap:clamp(28px,4vw,60px); }
 .book-copy { min-width:0; }
 .product-label { color:var(--on-dark-muted); font-weight:600; margin-bottom:14px; }
-.book-copy h1 { font-size:clamp(34px,4.35vw,66px); line-height:1.04; letter-spacing:-.045em; font-weight:800; }
+.book-title { font-size:clamp(34px,4.35vw,66px); line-height:1.04; letter-spacing:-.045em; font-weight:800; }
 .lead { color:var(--on-dark-muted); font-size:clamp(16px,1.25vw,19px); margin-top:18px; max-width:35em; }
 .book-ctas { display:flex; flex-direction:column; align-items:flex-start; gap:5px; margin-top:24px; }
 .book-ctas .btn { min-height:54px; font-size:16px; }
 .browser-link,.demo-link { display:inline-flex; align-items:center; min-height:44px; font-size:15px; color:var(--amber); font-weight:600; }
+.book-price { max-width:30em; margin:10px 0 0; color:var(--on-dark-muted); font-size:14px; line-height:1.45; text-wrap:balance; }
 .book-facts { list-style:none; padding:18px 0 0; margin:20px 0 0; border-top:1px solid var(--line-dark); display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
 .book-facts li { display:flex; flex-direction:column; gap:5px; }
 .book-facts b { font:800 clamp(24px,2.5vw,36px)/1 var(--font-display); }
@@ -48,6 +50,7 @@ a { text-underline-offset:.2em; }
 #spread-count { font-size:12px; font-family:var(--font-mono); }
 .demo-link { justify-content:center; width:100%; margin-top:6px; }
 .gallery { padding-block:clamp(55px,7vw,100px); }
+.gallery > .section-title:first-child { margin-top:0; }
 .section-title { font-size:clamp(30px,3.8vw,52px); margin:clamp(48px,7vw,90px) 0 24px; }
 .compare,.matrix { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
 .compare article,.matrix article { background:white; border:1px solid var(--line); border-radius:24px; padding:clamp(22px,3.5vw,44px); }
@@ -102,6 +105,10 @@ a { text-underline-offset:.2em; }
 .prose p,.prose li { line-height:1.75; }
 .prose p { margin:12px 0; }
 .prose a { color:var(--ginger-ink); }
+.prose .status { color:var(--ginger-ink); }   /* янтарный на белом листе не прочесть */
+.lost { background:var(--obsidian); }
+.lost .band { grid-template-rows:clamp(240px,76vw,440px); }
+@media(min-width:760px) { .lost .band { grid-template-rows:minmax(clamp(300px,33vw,560px),1fr); } }
 .nw { white-space:nowrap; }
 .contact-form { display:grid; gap:14px; padding:20px; margin:0 0 28px; background:var(--canvas); border-radius:16px; }
 .contact-form h2 { margin:0; }
@@ -110,6 +117,7 @@ a { text-underline-offset:.2em; }
 .contact-form button { justify-self:start; }
 .foot { background:var(--obsidian); color:var(--on-dark-muted); padding:28px 0; }
 .foot-in { display:flex; flex-wrap:wrap; gap:4px 22px; }
+.foot .doors a { color:var(--on-dark); font-size:16px; font-weight:600; }
 .foot a { display:inline-flex; gap:7px; align-items:center; min-height:44px; color:var(--on-dark-muted); font-size:14px; }
 .choose { display:grid; justify-items:center; align-content:center; gap:20px; padding:48px 24px; background:var(--obsidian); color:white; text-align:center; }
 .choose img { border-radius:18px; }
@@ -130,7 +138,7 @@ a { text-underline-offset:.2em; }
  .langs a { font-size:12px; padding-inline:7px; }
  .book-hero { padding-top:28px; }
  .book-hero-grid,.stage-in,.compare,.matrix,.game-link { grid-template-columns:minmax(0,1fr); }
- .book-copy h1 { max-width:17ch; }
+ .book-title { max-width:17ch; }
  .demo { padding:12px; }
  .open-book { min-height:0; grid-template-columns:1fr; }
  .open-book>img { min-height:0; aspect-ratio:16/11; height:auto; }
@@ -150,20 +158,26 @@ a { text-underline-offset:.2em; }
  .step-n { font-size:28px; }
 }
 /* Армянские слова длиннее: заголовок первого экрана мельче, чтобы строка фактов была выше 900 px. */
-html[lang="hy"] .book-copy h1 { font-size:clamp(30px,3.7vw,52px); line-height:1.08; text-wrap:balance; }
+html[lang="hy"] .book-title { font-size:clamp(30px,3.7vw,52px); line-height:1.08; text-wrap:balance; }
+@media(max-width:350px) { .brand span { display:none; } }
 @media(max-width:375px) { .book-facts { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 /* Compact language switch leaves room for the real book on phone. */
 .language-menu { position:relative; margin-left:auto; }
 .language-menu summary { display:flex; min-height:44px; align-items:center; gap:8px; padding:0 14px; cursor:pointer; color:var(--on-dark); border:1px solid var(--line-dark-strong); border-radius:99px; font-size:14px; }
-.language-menu summary::after { content:"⌄"; }
+.language-menu summary::after { content:""; width:7px; height:7px; border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:translateY(-2px) rotate(45deg); }
 .language-menu summary::-webkit-details-marker { display:none; }
 .language-menu .langs { position:absolute; top:calc(100% + 8px); right:0; z-index:10; min-width:190px; background:var(--obsidian-2); border:1px solid var(--line-dark-strong); padding:8px; border-radius:14px; box-shadow:0 12px 40px #0008; display:grid; }
 .language-menu:not([open]) .langs { display:none; }
 .language-menu .langs a { justify-content:flex-start; font-size:14px; }
 @media(max-width:760px) {
- .top-in { padding-block:8px; }
- .language-menu { order:1; }
- .menu { order:2; }
+ .top-in { padding-block:8px 2px; gap:0 8px; }
+ .top .out { margin-left:auto; padding:0 12px; font-size:13px; }
+ .language-menu { margin-left:0; }
+ .language-menu summary { padding:0 12px; font-size:13px; gap:6px; }
+ .language-menu .long { display:none; }
+ .language-menu .short { display:inline; }
+ .menu { order:2; flex:1 0 100%; flex-wrap:nowrap; margin-left:-8px; }
+ .menu a { font-size:14px; }
  .book-hero { padding-top:20px; }
  .product-label { margin-bottom:9px; }
  .lead { margin-top:12px; }
