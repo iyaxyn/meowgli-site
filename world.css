@@ -106,11 +106,8 @@ a { text-underline-offset:.2em; }
 .prose p { margin:12px 0; }
 .prose a { color:var(--ginger-ink); }
 .prose .status { color:var(--ginger-ink); }   /* янтарный на белом листе не прочесть */
-.lost { background:var(--obsidian); }
 .lost-say { margin-bottom:26px; color:var(--on-dark); font-size:17px; font-weight:600; }
 .lost-say a { color:var(--amber); }
-.lost .band { grid-template-rows:clamp(240px,76vw,440px); }
-@media(min-width:760px) { .lost .band { grid-template-rows:minmax(clamp(300px,33vw,560px),1fr); } }
 .nw { white-space:nowrap; }
 .contact-form { display:grid; gap:14px; padding:20px; margin:0 0 28px; background:var(--canvas); border-radius:16px; }
 .contact-form h2 { margin:0; }
